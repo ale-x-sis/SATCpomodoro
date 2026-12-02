@@ -1,0 +1,14 @@
+// User-initiated YouTube embeds; no audio files redistributed.
+const root=document.querySelector('#listening-room');
+const tracks=[{title:'Study and work with SATC | Jazz',artist:'TOUT Studio',id:'uEWJkk6X8fg'}];
+let index=0,player=null,ready=false,playing=false,started=false;
+root.innerHTML='<p class="eyebrow">The Listening Room</p><h3>Somewhere Downtown</h3><p class="muted">Jazz, iced coffee & city sounds.</p><p id="lr-track"></p><div class="row"><button id="lr-play" class="primary">Play</button><label for="lr-volume">Volume</label><input id="lr-volume" type="range" min="0" max="100" value="35"></div><p id="lr-status" class="muted" aria-live="polite">Music is optional. Press Play to load YouTube.</p><div id="lr-video" style="display:none;max-width:480px;margin-top:14px"><div id="lr-embed"></div></div><p><a id="lr-source" target="_blank" rel="noopener noreferrer">Listen on YouTube ↗</a></p>';
+const $=s=>root.querySelector(s);
+function labels(){const t=tracks[index];$('#lr-track').textContent=t.title+' · '+t.artist;$('#lr-source').href='https://www.youtube.com/watch?v='+t.id}
+function status(text){$('#lr-status').textContent=text}
+function sync(){ $('#lr-play').textContent=playing?'Pause':started&&!ready?'Loading…':'Play';$('#lr-play').disabled=started&&!ready}
+function mount(){if(started)return;started=true;sync();$('#lr-video').style.display='block';status('Loading the original YouTube player…');const timeout=setTimeout(()=>{if(!ready){started=false;sync();status('Player unavailable. Use the YouTube link below.')}},12000);
+function init(){if(player)return;player=new window.YT.Player('lr-embed',{width:'100%',height:'270',videoId:tracks[index].id,host:'https://www.youtube-nocookie.com',playerVars:{playsinline:1,rel:0,origin:location.origin},events:{onReady:()=>{clearTimeout(timeout);ready=true;player.setVolume(Number($('#lr-volume').value));status('Ready. Press Play here or in the video.');sync()},onStateChange:e=>{playing=e.data===1;sync();if(playing)status('Now playing');else if(e.data===0)status('Track ended');else if(e.data===2)status('Paused')},onError:()=>{clearTimeout(timeout);ready=false;started=false;sync();status('This video cannot play here. Open the original on YouTube.')}}})}
+if(window.YT&&window.YT.Player)init();else{window.onYouTubeIframeAPIReady=init;const script=document.createElement('script');script.src='https://www.youtube.com/iframe_api';script.onerror=()=>{clearTimeout(timeout);started=false;sync();status('YouTube could not load. Use the link below.')};document.head.append(script)}}
+$('#lr-play').onclick=()=>{if(!ready){mount();return}if(playing)player.pauseVideo();else player.playVideo()};
+$('#lr-volume').oninput=()=>{if(ready)player.setVolume(Number($('#lr-volume').value))};labels();sync();
