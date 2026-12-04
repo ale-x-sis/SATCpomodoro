@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "scripts": {
+    "build:social": "node scripts/social-cover.mjs"
+  },
+  "dependencies": {
+    "satori": "0.12.2",
+    "@resvg/resvg-js": "2.6.2",
+    "@fontsource/homemade-apple": "^5.0.0",
+    "@fontsource/cormorant-garamond": "^5.0.0",
+    "@fontsource/dm-sans": "^5.0.0"
+  }
+}
