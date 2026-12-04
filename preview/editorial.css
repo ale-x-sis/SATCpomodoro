@@ -76,3 +76,13 @@ header h1,h2,.tile h3,.quick-steps h3{word-spacing:.24em;letter-spacing:.025em}
 .timer-status{font:italic 22px/1.4 'Cormorant Garamond',Georgia,serif;margin:18px 0 0}.focus-timer .eyebrow{margin-top:0}
 .listening-room{text-align:center;border-top:1px solid #b98e8d;padding:20px 8px 12px}.listening-room h2{font-size:21px;margin:0 0 12px}.listening-room p,.listening-room a{font:600 21px/1.4 'Cormorant Garamond',Georgia,serif}.listening-room p{font-weight:500;margin:8px 0 12px}.listening-room a{text-underline-offset:4px}.focus-skyline{margin:18px auto 0;max-width:280px}.focus-skyline .tagline{font-size:18px;margin:8px 0}
 @media(max-width:680px){.focus-layout{grid-template-columns:1fr;gap:12px}.setup-panel{padding:18px}.focus-timer{margin:24px 0 30px}.focus-timer .clock{font-size:clamp(66px,16vw,90px)}}
+
+/* Final approved homepage arrangement. */
+.quick-start{border-top:0;border-bottom:1px solid #b98e8d;margin:0 0 25px;padding:0 0 18px}
+.quick-start summary{font:clamp(16px,3vw,23px)/2 'Homemade Apple',cursive;word-spacing:.24em;text-align:center;cursor:pointer;list-style:none}
+.quick-start summary::-webkit-details-marker{display:none}
+.quick-start summary span{font:13px 'DM Sans',sans-serif}
+.quick-steps{margin-top:12px;gap:18px}.quick-steps h3{font:600 22px 'Cormorant Garamond',Georgia,serif;color:#181614;margin:0}.quick-steps p{font:500 19px/1.3 'Cormorant Garamond',Georgia,serif;color:#795e59;margin:6px 0}
+.focus-layout{gap:24px;align-items:stretch;margin:24px auto 28px}.focus-setup{display:flex;flex-direction:column}.setup-panel{flex:1;padding:22px}.focus-setup h2{font-size:23px;margin:0 0 22px}
+.focus-main{display:flex;flex-direction:column;gap:23px;justify-content:space-between;min-width:0}.focus-timer{margin:8px 0;padding:26px 15px}.listening-room{text-align:left;padding:15px 4px 0}.listening-room h2.eyebrow{font:400 11px/1.6 'DM Sans',sans-serif;letter-spacing:1.5px;word-spacing:normal;text-align:left;margin:0 0 10px}.listening-room p{color:#795e59}.listening-room a{text-decoration:underline;text-underline-offset:4px}.focus-skyline{max-width:300px;margin:auto}
+@media(max-width:680px){.focus-layout{gap:24px}.setup-panel{padding:18px}.quick-steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.quick-steps h3{font-size:20px}.quick-steps p{font-size:17px}.focus-main{gap:23px}}
