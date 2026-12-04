@@ -41,3 +41,20 @@ button:not(nav button):not(.option),.field{border-radius:9px}
 #reader-feedback,#feedback{text-align:center;min-height:20px}
 #grind{margin-top:16px}
 footer{justify-content:center;text-align:center}
+
+/* Give the signature script room to breathe and keep activity choices readable. */
+header h1,h2,.tile h3,.quick-steps h3{word-spacing:.24em;letter-spacing:.025em}
+.intermission-menu{border:1px solid #d6c4b9;border-radius:10px;background:#fffaf5;overflow:hidden}
+.intermission-menu summary{padding:14px 17px;cursor:pointer;list-style:none;font:600 23px 'Cormorant Garamond',Georgia,serif;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.intermission-menu summary::-webkit-details-marker{display:none}
+.menu-arrow{font:16px 'DM Sans',sans-serif}
+.intermission-menu[open] .menu-arrow{transform:rotate(180deg)}
+.intermission-options{border-top:1px solid #d6c4b9;padding:5px 8px}
+.intermission-options button{display:block;text-align:left;width:100%;background:transparent;border:0;border-radius:7px;padding:13px 12px}
+.intermission-options button+button{border-top:1px solid #eee3d9}
+.intermission-options button:hover,.intermission-options button[aria-pressed=true]{background:#f2e3df}
+.intermission-options strong{display:block;font:700 22px 'Cormorant Garamond',Georgia,serif;margin-bottom:3px}
+.intermission-options button span{display:block;font:13px/1.5 'DM Sans',sans-serif;color:#795e59}
+.intermission-description{margin:9px 0 18px;font:500 18px/1.4 'Cormorant Garamond',Georgia,serif}
+.about details{padding:17px 0}
+.about details p{margin:14px 0 5px;line-height:1.45}
