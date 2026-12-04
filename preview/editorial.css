@@ -58,3 +58,21 @@ header h1,h2,.tile h3,.quick-steps h3{word-spacing:.24em;letter-spacing:.025em}
 .intermission-description{margin:9px 0 18px;font:500 18px/1.4 'Cormorant Garamond',Georgia,serif}
 .about details{padding:17px 0}
 .about details p{margin:14px 0 5px;line-height:1.45}
+
+/* Focus session: separate setup, countdown, and listening room. */
+.focus-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start;margin:24px auto 36px}
+.focus-setup h2{margin:0 0 18px}.setup-panel{padding:24px;background:#fffaf5;border:1px solid #d6c4b9;border-radius:14px}
+.setup-panel .eyebrow{margin:24px 0 10px}.setup-panel .eyebrow:first-child{margin-top:0}
+.setup-note{font:500 21px/1.4 'Cormorant Garamond',Georgia,serif;color:#795e59;margin:10px 0}
+.session-track{display:flex;gap:4px;margin:20px auto 10px;max-width:540px}
+.session-segment{height:10px;border-radius:5px;min-width:0}.session-segment.work{flex:5;border:1px solid #781e24;background:transparent}.session-segment.rest{flex:1;border:1px solid #c99b95;background:#f2e3df}
+.session-segment.work.current,.session-segment.work.complete{background:#781e24}.session-segment.rest.current,.session-segment.rest.complete{background:#c99b95}
+.session-segment.current{outline:1px solid #795e59;outline-offset:2px}
+.session-legend{display:flex;justify-content:center;gap:18px;font-size:11px;color:#795e59}.setup-panel .session-legend{justify-content:flex-start}
+.session-legend span{display:flex;align-items:center;gap:6px}.session-legend i{display:inline-block;width:18px;height:7px;border-radius:4px}.session-legend i.work{background:#781e24}.session-legend i.rest{background:#f2e3df;border:1px solid #c99b95}
+.focus-timer{position:relative;margin:36px 0 30px;background:#f2e3df;border-radius:12px;padding:28px 16px;text-align:center}
+.focus-timer:before,.focus-timer:after{content:'';position:absolute;left:0;right:0;height:9px;background:radial-gradient(circle at 9px 0,#f2e3df 8.5px,transparent 9px) repeat-x;background-size:18px 9px;pointer-events:none}.focus-timer:before{top:-8px;transform:rotate(180deg)}.focus-timer:after{bottom:-8px}
+.focus-timer .clock{font-size:clamp(58px,8vw,96px);letter-spacing:-3px;font-weight:700}.round-label{text-transform:uppercase;font-size:12px;letter-spacing:1.4px;font-weight:600;margin:10px 0}
+.timer-status{font:italic 22px/1.4 'Cormorant Garamond',Georgia,serif;margin:18px 0 0}.focus-timer .eyebrow{margin-top:0}
+.listening-room{text-align:center;border-top:1px solid #b98e8d;padding:20px 8px 12px}.listening-room h2{font-size:21px;margin:0 0 12px}.listening-room p,.listening-room a{font:600 21px/1.4 'Cormorant Garamond',Georgia,serif}.listening-room p{font-weight:500;margin:8px 0 12px}.listening-room a{text-underline-offset:4px}.focus-skyline{margin:18px auto 0;max-width:280px}.focus-skyline .tagline{font-size:18px;margin:8px 0}
+@media(max-width:680px){.focus-layout{grid-template-columns:1fr;gap:12px}.setup-panel{padding:18px}.focus-timer{margin:24px 0 30px}.focus-timer .clock{font-size:clamp(66px,16vw,90px)}}
