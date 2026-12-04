@@ -71,11 +71,11 @@ export const readerBank = [
     "Maria"
   ],
   [
-    "Who introduces Carrie to Gilles?",
-    "Amalita Amalfi",
-    "Laney Berlin",
+    "What is the name of the married friend Carrie advises about her unhappy marriage?",
     "Susan Sharon",
-    "Bitsy von Muffling"
+    "Laney Berlin",
+    "Enid Frick",
+    "Nina Katz"
   ],
   [
     "How much did Patricia Field reportedly pay for Carrie's opening-credits tutu?",
@@ -232,11 +232,11 @@ export const readerBank = [
     "Role-playing as strangers"
   ],
   [
-    "Which designer makes the bag Samantha tries to obtain using Lucy Liu's name?",
-    "Hermès",
-    "Chanel",
-    "Gucci",
-    "Fendi"
+    "What procedure is Samantha considering when her breast cancer is discovered?",
+    "Breast augmentation",
+    "LASIK",
+    "Dental surgery",
+    "Knee surgery"
   ],
   [
     "What is Steve's dog called?",
@@ -337,11 +337,11 @@ export const readerBank = [
     "Mike"
   ],
   [
-    "What is the name of Carrie's younger comic-book-store boyfriend?",
-    "Wade",
-    "Sean",
-    "Ray",
-    "Bill"
+    "What does Carrie discover that Aidan dislikes about her habits when they first date?",
+    "Her smoking",
+    "Her reading",
+    "Her cooking",
+    "Her running"
   ],
   [
     "Which of Carrie's boyfriends works in a comic-book store?",
@@ -372,11 +372,11 @@ export const readerBank = [
     "Simon"
   ],
   [
-    "What is the name of the character played by Jason Lewis?",
-    "Smith Jerrod",
-    "Jack Berger",
-    "Aidan Shaw",
-    "Steve Brady"
+    "Who plays Samantha's boyfriend Smith Jerrod?",
+    "Jason Lewis",
+    "David Eigenberg",
+    "Evan Handler",
+    "John Corbett"
   ],
   [
     "Which basketball team employs Robert Leeds?",
@@ -442,18 +442,18 @@ export const readerBank = [
     "A designer handbag"
   ],
   [
-    "What is the name of Carrie's friend who hosts the party where her shoes disappear?",
-    "Kyra",
-    "Laney",
-    "Susan",
-    "Enid"
+    "What is the name of the club Carrie visits after Berger's breakup?",
+    "Bed",
+    "Tao",
+    "Lotus",
+    "Bungalow 8"
   ],
   [
-    "Whose shoes are stolen at Kyra's party?",
-    "Carrie's",
-    "Samantha's",
-    "Charlotte's",
-    "Miranda's"
+    "What designer makes Carrie's missing shoes at Kyra's party?",
+    "Manolo Blahnik",
+    "Jimmy Choo",
+    "Christian Louboutin",
+    "Stuart Weitzman"
   ],
   [
     "What does the Chinese restaurant employee do when Miranda places her usual order?",
@@ -554,11 +554,11 @@ export const readerBank = [
     "A book launch"
   ],
   [
-    "What beverage is Smith's Absolute Hunk campaign advertising?",
-    "Vodka",
-    "Champagne",
-    "Whiskey",
-    "Gin"
+    "What procedure does Samantha get after seeing a photo of herself looking older?",
+    "A chemical peel",
+    "A nose job",
+    "A tattoo removal",
+    "A facelift"
   ],
   [
     "Which city does Carrie visit on her book tour to reunite with Big?",
@@ -568,11 +568,11 @@ export const readerBank = [
     "Chicago"
   ],
   [
-    "Where does Samantha end her relationship with Richard on a group trip?",
-    "Atlantic City",
-    "Miami",
-    "Las Vegas",
-    "Los Angeles"
+    "What accessory does Samantha complain is uncomfortable during the Atlantic City trip?",
+    "A pearl thong",
+    "A corset",
+    "A pair of boots",
+    "A tiara"
   ],
   [
     "Whose birthday prompts the Atlantic City trip?",
@@ -582,11 +582,11 @@ export const readerBank = [
     "Miranda's"
   ],
   [
-    "Which city do the women visit for meetings about adapting Carrie's column?",
-    "Los Angeles",
-    "London",
-    "Chicago",
-    "Miami"
+    "Who plays Miranda's boyfriend Robert Leeds?",
+    "Blair Underwood",
+    "David Duchovny",
+    "John Slattery",
+    "Kyle MacLachlan"
   ],
   [
     "What does Carrie discover about the accommodations on her cross-country train trip?",
@@ -778,11 +778,11 @@ export const readerBank = [
     "Lymphoma"
   ],
   [
-    "What is the name of the character played by Willie Garson?",
-    "Stanford Blatch",
-    "Anthony Marentino",
-    "Harry Goldenblatt",
-    "Jack Berger"
+    "Who plays Stanford Blatch?",
+    "Willie Garson",
+    "Evan Handler",
+    "James Remar",
+    "David Eigenberg"
   ],
   [
     "Who has bought Carrie's apartment before their breakup forces her to buy it back?",
