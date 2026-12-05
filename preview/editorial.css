@@ -161,3 +161,11 @@ header h1,h2,.tile h3,.quick-steps h3{word-spacing:.24em;letter-spacing:.025em}
 .quick-start summary:hover{background:transparent}
 .quick-start summary .guide-arrow{width:10px;height:10px}
 @media(max-width:680px){.quick-start summary{font-size:23px;min-height:44px}}
+
+/* Editorial creator credit, shared across all views. */
+.folio{align-items:baseline;flex-wrap:wrap}.folio span:last-child{margin-left:auto;white-space:nowrap}
+footer{flex-direction:column;align-items:center;gap:9px}
+footer .creator-credit,footer .creator-copyright{font:400 14px/1.5 'DM Sans',sans-serif;letter-spacing:0;text-transform:none;color:#795e59;margin:0}
+footer .creator-credit a{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:4px}
+footer .creator-copyright{font-size:12px}
+@media(max-width:380px){.folio{font-size:9px;letter-spacing:.6px;gap:6px}footer .creator-credit{font-size:13px}}
