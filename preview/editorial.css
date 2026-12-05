@@ -96,3 +96,38 @@ header h1,h2,.tile h3,.quick-steps h3{word-spacing:.24em;letter-spacing:.025em}
 .sound-test-options{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:8px}.sound-test-options button{text-align:left}
 .alert-volume{display:flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 4px}.alert-volume input{width:100px;max-width:40%;accent-color:#781e24;margin:0}.alert-volume span{min-width:32px;text-align:right;font-variant-numeric:tabular-nums}
 .alert-note{font:400 11px/1.5 'DM Sans',sans-serif;color:#795e59;margin:5px 0}.alert-note:empty{display:none}
+
+/* Custom edition fields appear only when requested. */
+.custom-fields[hidden]{display:none}
+.custom-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 8px}
+.custom-fields label{font:400 12px/1.5 'DM Sans',sans-serif;color:#781e24;display:flex;flex-direction:column;gap:5px;min-width:0}
+.custom-fields input{width:100%;min-width:0;box-sizing:border-box;border:1px solid #d6c4b9;border-radius:8px;background:#faf6ef;color:#781e24;padding:8px;font:500 16px 'DM Sans',sans-serif}
+.custom-fields button{grid-column:1/-1;justify-self:start;max-width:100%;white-space:normal}
+.focus-setup,.setup-panel,.focus-main,.focus-timer,.alert-controls,.intermission-menu,.quick-steps>*{min-width:0;max-width:100%}
+.focus-skyline svg,.game svg{max-width:100%;height:auto}
+.session-track{min-width:0}.session-segment{min-width:2px}
+.alert-actions,.alert-volume,.session-legend{flex-wrap:wrap}
+@media(max-width:680px){
+ main{width:100%;padding-inline:clamp(12px,4vw,24px)}
+ .focus-layout{grid-template-columns:minmax(0,1fr)}
+ .focus-timer .clock{font-size:clamp(48px,15vw,90px);letter-spacing:-2px}
+ .setup-panel .row{gap:7px}
+ .setup-panel .row button{padding:9px 12px;min-height:44px}
+ .focus-timer .row button{padding:9px 12px;min-height:44px}
+ .intermission-menu summary,.intermission-options button,.listening-room a,.alert-controls button,.quick-start summary{overflow-wrap:anywhere}
+ .alert-controls button,.alert-controls summary{min-height:32px}
+ .quick-steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+ nav{gap:clamp(0px,2vw,12px);flex-wrap:wrap}
+ nav button{font-size:11px;padding:12px 7px;letter-spacing:.7px}
+ .session-track{gap:3px}
+}
+@media(max-width:380px){
+ .setup-panel{padding:14px}
+ .quick-steps{grid-template-columns:minmax(0,1fr);gap:8px}
+ .quick-steps p{margin:4px 0}
+ .tiles{grid-template-columns:minmax(0,1fr)}
+ .focus-timer{padding-inline:12px}
+ .alert-actions{gap:12px}
+ .custom-fields{gap:8px}
+ .session-track{gap:2px}
+}
