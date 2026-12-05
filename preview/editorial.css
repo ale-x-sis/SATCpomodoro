@@ -86,3 +86,13 @@ header h1,h2,.tile h3,.quick-steps h3{word-spacing:.24em;letter-spacing:.025em}
 .focus-layout{gap:24px;align-items:stretch;margin:24px auto 28px}.focus-setup{display:flex;flex-direction:column}.setup-panel{flex:1;padding:22px}.focus-setup h2{font-size:23px;margin:0 0 22px}
 .focus-main{display:flex;flex-direction:column;gap:23px;justify-content:space-between;min-width:0}.focus-timer{margin:8px 0;padding:26px 15px}.listening-room{text-align:left;padding:15px 4px 0}.listening-room h2.eyebrow{font:400 11px/1.6 'DM Sans',sans-serif;letter-spacing:1.5px;word-spacing:normal;text-align:left;margin:0 0 10px}.listening-room p{color:#795e59}.listening-room a{text-decoration:underline;text-underline-offset:4px}.focus-skyline{max-width:300px;margin:auto}
 @media(max-width:680px){.focus-layout{gap:24px}.setup-panel{padding:18px}.quick-steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.quick-steps h3{font-size:20px}.quick-steps p{font-size:17px}.focus-main{gap:23px}}
+
+/* Compact, optional alert settings under the countdown. */
+.alert-controls{border-top:1px solid #d6b6b2;padding-top:12px;margin:16px auto 0;max-width:350px;font:400 12px/1.45 'DM Sans',sans-serif;color:#781e24}
+.alert-actions{display:flex;justify-content:center;align-items:flex-start;gap:16px}
+.alert-controls button,.alert-controls summary{font:500 12px/1.4 'DM Sans',sans-serif;letter-spacing:0;color:#781e24;border:0;background:transparent;padding:4px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.alert-controls button:disabled{opacity:.7;text-decoration:none;cursor:default}
+.alert-controls details{border:0;background:transparent;margin:0;padding:0}.alert-controls summary{list-style:none}.alert-controls summary::-webkit-details-marker{display:none}
+.sound-test-options{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:8px}.sound-test-options button{text-align:left}
+.alert-volume{display:flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 4px}.alert-volume input{width:100px;max-width:40%;accent-color:#781e24;margin:0}.alert-volume span{min-width:32px;text-align:right;font-variant-numeric:tabular-nums}
+.alert-note{font:400 11px/1.5 'DM Sans',sans-serif;color:#795e59;margin:5px 0}.alert-note:empty{display:none}
