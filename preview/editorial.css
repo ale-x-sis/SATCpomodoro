@@ -245,3 +245,12 @@ h3, .quick-steps h3 {
 @media(max-width:680px) {
   .quick-start summary { font-size: 23px; min-height: 44px; }
 }
+
+/* Use a full directional arrow, rather than a chevron. */
+.quick-start summary .guide-arrow,
+.quick-start[open] summary .guide-arrow {
+  width: auto; height: auto; margin: 0; border: 0;
+  transform: none; font: 500 1em/1 var(--font-ui);
+}
+.quick-start summary .guide-arrow::before { content: '↓'; }
+.quick-start[open] summary .guide-arrow::before { content: '↑'; }
